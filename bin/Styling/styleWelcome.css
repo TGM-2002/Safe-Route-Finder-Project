@@ -1,0 +1,48 @@
+/* Welcome Screen Styles - Refined for consistency with Auth Screen */
+
+.welcome-layout {
+    -fx-alignment: center;
+    -fx-background-color: linear-gradient(to bottom, #0F2027, #203A43, #2C5364); /* Smooth gradient background */
+    -fx-padding: 50px;
+    -fx-spacing: 30px; /* Slightly more breathing space */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.8), 20, 0, 0, 10); /* Depth shadow */
+    -fx-background-radius: 15px;
+}
+
+.welcome-title {
+    -fx-font-size: 32px; /* Bigger, bolder title */
+    -fx-text-fill: #64FFDA;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(100, 255, 218, 0.8), 8, 0, 0, 0); /* Teal glow */
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.welcome-subtitle {
+    -fx-font-size: 18px;
+    -fx-text-fill: #CCD6F6;
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-effect: dropshadow(gaussian, rgba(204, 214, 246, 0.4), 4, 0, 0, 0); /* Soft subtitle glow */
+}
+
+.welcome-button {
+    -fx-font-size: 16px;
+    -fx-padding: 12px 25px;
+    -fx-background-color: rgba(100, 255, 218, 0.05);
+    -fx-text-fill: #64FFDA;
+    -fx-border-color: #64FFDA;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(100, 255, 218, 0.5), 6, 0, 0, 0); /* Enhanced glow */
+    -fx-transition: all 0.3s ease-in-out;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.welcome-button:hover {
+    -fx-background-color: rgba(100, 255, 218, 0.15);
+    -fx-effect: dropshadow(gaussian, rgba(100, 255, 218, 0.8), 10, 0, 0, 0); /* Stronger hover glow */
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}

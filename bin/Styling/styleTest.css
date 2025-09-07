@@ -1,0 +1,174 @@
+/* Base styles */
+.root {
+    -fx-background-color: #12181F;
+    -fx-font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    -fx-text-fill: #CCD6F6;
+}
+
+/* Top Section: Clock and Safety Indicator */
+.top-container {
+    -fx-background-color: #12181F;
+    -fx-padding: 15px;
+    -fx-alignment: center;
+    -fx-spacing: 20px;
+}
+
+/* Center Section: Map */
+.map-container {
+    -fx-background-color: #12181F;
+    -fx-border-color: #33475B;
+    -fx-border-width: 1px;
+}
+
+.map-placeholder {
+    -fx-text-fill: #49565D;
+    -fx-font-style: italic;
+}
+
+/* Right Section: Controls */
+.controls-panel {
+    -fx-background-color: #12181F;
+    -fx-padding: 20px;
+    -fx-spacing: 15px;
+}
+
+.controls-panel > * {
+    -fx-text-fill: #CCD6F6;
+}
+
+.controls-panel Label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #8892B0;
+    -fx-padding-bottom: 5px;
+}
+
+.controls-panel CheckBox {
+    -fx-text-fill: #CCD6F6;
+    -fx-font-size: 14px;
+    -fx-padding: 5px 0;
+}
+
+.check-box .box {
+    -fx-background-color: #2E3A4D;
+    -fx-border-color: #49565D;
+    -fx-border-radius: 3px;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: #64FFDA;
+}
+
+/* Input fields */
+.input-field {
+    -fx-background-color: #1F2A36;
+    -fx-text-fill: #CCD6F6;
+    -fx-border-color: #49565D;
+    -fx-border-radius: 3px;
+    -fx-padding: 8px 10px;
+    -fx-font-size: 14px;
+}
+
+/* ComboBox editor */
+.combo-box .text-field {
+    -fx-text-fill: #64FFDA;
+}
+
+/* ComboBox popup list */
+.combo-box .list-cell {
+    -fx-text-fill: #CCD6F6;
+    -fx-background-color: #1F2A36;
+}
+
+.combo-box .list-cell:filled:selected {
+    -fx-background-color: #25303D;
+    -fx-text-fill: #64FFDA;
+}
+
+/* Action Buttons */
+.action-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #64FFDA;
+    -fx-padding: 10px 15px;
+    -fx-border-color: #64FFDA;
+    -fx-border-width: 1px;
+    -fx-background-radius: 5px;
+    -fx-border-radius: 5px;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-alignment: center;
+    -fx-effect: dropshadow(gaussian, rgba(100, 255, 218, 0.7), 8, 0.5, 0, 0);
+}
+
+.action-button:hover {
+    -fx-background-color: rgba(100, 255, 218, 0.1);
+    -fx-effect: dropshadow(gaussian, rgba(100, 255, 218, 0.9), 10, 0.7, 0, 0);
+}
+
+/* Slider */
+.slider {
+    -fx-padding: 5px 0;
+}
+
+.slider .track {
+    -fx-background-color: #49565D;
+    -fx-border-color: #6A7887;
+    -fx-border-radius: 2px;
+    -fx-background-radius: 2px;
+    -fx-pref-height: 5px;
+}
+
+.slider .thumb {
+    -fx-background-color: #64FFDA;
+    -fx-border-color: #8892B0;
+    -fx-border-radius: 7px;
+    -fx-pref-width: 14px;
+    -fx-pref-height: 14px;
+    -fx-effect: dropshadow(gaussian, rgba(100, 255, 218, 0.5), 3, 0, 0, 0);
+}
+
+.slider .axis {
+    -fx-tick-label-fill: #8892B0;
+    -fx-minor-tick-length: 0;
+    -fx-major-tick-length: 5;
+}
+
+/* Tooltip */
+.crime-tooltip {
+    -fx-font-size: 14px;
+    -fx-background-color: rgba(0, 0, 0, 0.85);
+    -fx-text-fill: #CCD6F6;
+    -fx-padding: 5px;
+    -fx-border-radius: 3px;
+}
+
+/* Safety Window */
+.safety-window {
+    -fx-background-color: linear-gradient(to bottom, #0F2027, #203A43, #2C5364);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.7), 20, 0, 0, 10);
+    -fx-background-radius: 15px;
+}
+
+/* Titles & Text */
+.safety-title {
+    -fx-font-size: 26px;
+    -fx-text-fill: #64FFDA;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(100, 255, 218, 0.8), 6, 0, 0, 0);
+}
+
+.safety-tip {
+    -fx-font-size: 16px;
+    -fx-text-fill: #CCD6F6;
+    -fx-effect: dropshadow(gaussian, rgba(204, 214, 246, 0.4), 2, 0, 0, 0);
+}
+
+/* Section Titles */
+.safety-section-title {
+    -fx-font-size: 20px;
+    -fx-text-fill: #64FFDA;
+    -fx-font-weight: bold;
+    -fx-padding: 10 0 5 0;
+    -fx-effect: dropshadow(gaussian, rgba(100, 255, 218, 0.6), 4, 0, 0, 0);
+}

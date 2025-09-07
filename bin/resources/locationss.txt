@@ -1,0 +1,46 @@
+﻿Location,X,Y,CrimeScore
+UJ APK Campus,256,187,6
+UJ Stadium,217,120,7
+Perthweg St,117,252,8
+UJ APB Campus,807,338,6
+UJ Soweto Campus,108,460,3
+Monmouth Rd,136,38,5
+Inverness Rd,138,34,5
+Westdene Dam,205,136,6
+Ararat St,218,158,7
+Arbedeen St,213,182,7
+Akademie road(UJ Gate 6),216,271,6
+Student Ave St,219,302,6
+St Ermins St,169,348,5
+Plunkett Ave,79,35,4
+PortLand Ave,129,342,5
+Magalies St,32,375,4
+Huntley St,156,369,4
+Hampton Ave,229,381,4
+Caroline St,196,404,4
+High St,237,465,4
+Brixton Multipurpose Center,248,483,9
+Collins St,242,444,8
+Campus Square,445,185,5
+Melville,627,17,3
+Fulham Rd,310,433,6
+Barnes Rd,320,416,2
+Wargrave Ave,420,322,2
+Kingston Ave,533,368,2
+Finsbury Ave,537,386,2
+SABC,598,346,1
+Linsfield Museum,582,265,3
+Richmond Ave,522,254,2
+Putney Rd,491,454,4
+Annet Rd,718,283,3
+Braamfontein,809,324,4
+Virgin Active,817,259,4
+Netcare Milpark,788,137,5
+Autocare WS,769,233,5
+Loch Ave,899,111,1
+Westcliff Ave,888,101,3
+Goshen Church,172,87,4
+Auckland ave,371,162,4
+Clamart Rd,730,162,5
+Napier rd,871,169,5
+Doveton Rd,979,126,5

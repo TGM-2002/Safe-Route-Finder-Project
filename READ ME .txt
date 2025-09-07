@@ -1,0 +1,77 @@
+README - Pathfinder JavaFX Application
+======================================
+
+This application is a JavaFX-based GUI program packaged into a runnable JAR file named `pathfinder.jar`.
+
+To run this application, you must have:
+- Java 21 or newer installed on your system.
+- JavaFX SDK installed locally.
+
+------------------------------------------------------------
+INSTRUCTIONS FOR RUNNING THE APPLICATION
+------------------------------------------------------------
+
+You need to provide the correct path to your local JavaFX SDK's "lib" folder when running the application.
+
+Use the following command format depending on your operating system:
+
+------------------------------------------------------------
+For macOS or Linux:
+------------------------------------------------------------
+
+Open Terminal and run the following command:
+
+java --module-path /path/to/your/javafx-sdk/lib 
+     --add-modules javafx.controls,javafx.fxml,javafx.swing,java.desktop 
+     -jar pathfinder.jar
+
+**IMPORTANT:** Replace `/path/to/your/javafx-sdk/lib` with the actual path to the `lib` directory in your JavaFX SDK folder.
+
+Example:
+
+java --module-path /Users/yourusername/Downloads/javafx-sdk-21.0.2/lib 
+     --add-modules javafx.controls,javafx.fxml,javafx.swing,java.desktop 
+     -jar pathfinder.jar
+
+------------------------------------------------------------
+For Windows:
+------------------------------------------------------------
+
+Open Command Prompt and run the following command:
+
+java --module-path "C:\Path\To\Your\javafx-sdk\lib" 
+     --add-modules javafx.controls,javafx.fxml,javafx.swing,java.desktop 
+     -jar pathfinder.jar
+
+**IMPORTANT:** Replace `"C:\Path\To\Your\javafx-sdk\lib"` with the actual path to the JavaFX SDK's `lib` directory.
+
+Example:
+
+java --module-path "C:\Users\yourname\Downloads\javafx-sdk-21.0.2\lib" 
+     --add-modules javafx.controls,javafx.fxml,javafx.swing,java.desktop 
+     -jar pathfinder.jar
+
+Note:
+- The `^` symbol in Windows is used to split a command across multiple lines.
+- If your path contains spaces, enclose it in double quotes as shown above.
+
+------------------------------------------------------------
+TROUBLESHOOTING
+------------------------------------------------------------
+
+1. **"Error: JavaFX runtime components are missing"**
+   - This means JavaFX was not found at the specified path.
+   - Double-check the path to the `lib` folder.
+
+2. **"Error: Could not find or load main class"**
+   - Ensure `pathfinder.jar` is in the current directory or provide the full path to it.
+
+3. **Check your Java version**
+   - Run `java -version` to make sure you're using Java 17 or newer.
+
+------------------------------------------------------------
+HELPFUL LINKS
+------------------------------------------------------------
+
+- Download JavaFX SDK: https://openjfx.io/
+- Install Java: https://adoptium.net/

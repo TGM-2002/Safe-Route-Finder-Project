@@ -1,0 +1,37 @@
+.splash-layout {
+    -fx-background-color: linear-gradient(to bottom, #0F2027, #203A43, #2C5364); /* Matching gradient */
+    -fx-alignment: center;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.8), 20, 0, 0, 10); /* Consistent depth shadow */
+}
+
+
+.welcome-layout {
+    -fx-background-color: #111;
+    -fx-padding: 20;
+    -fx-alignment: center;
+}
+
+.welcome-title {
+    -fx-text-fill: white;
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+}
+
+.welcome-subtitle {
+    -fx-text-fill: #ccc;
+    -fx-font-size: 18px;
+}
+
+.welcome-button {
+    -fx-background-color: #f76c6c;
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-padding: 10 20;
+    -fx-background-radius: 10;
+}
+.splash-title {
+    -fx-text-fill: white;
+    -fx-font-size: 48px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(100, 255, 218, 0.8), 20, 0, 0, 0); /* Teal glow */
+}
